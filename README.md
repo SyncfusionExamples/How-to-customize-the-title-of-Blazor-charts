@@ -1,21 +1,27 @@
 # How to customize the title of Blazor charts
 
-This article explains how to customize the title of [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) component.
+## Overview
+
+This sample demonstrates how to customize the title of a Syncfusion [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) component. The chart renders medal data using a column series and applies title styling through the `ChartTitleStyle` configuration.
+
+The sample shows how to control title appearance by modifying alignment, font family, font color, and text overflow behavior. These customization options help developers create more visually appealing charts that align with application branding and design requirements.
 
 ## Features
 
-* Customize chart title text and appearance.
-* Apply custom font size, font family, and font style to chart titles.
-* Change title colors to match application themes and branding.
-* Align chart titles horizontally within the chart area.
-* Improve chart readability with visually distinct titles.
-* Configure title settings programmatically through chart APIs.
-* Enhance data visualization presentation with personalized chart headers.
+- **Custom Chart title styling** - Demonstrates how to customize the appearance of chart titles to match application branding and design requirements.
+- **Title formatting options** - Configures title properties such as font size, font family, font weight, color, and alignment.
+- **Enhanced visual presentation** - Improves chart aesthetics with professionally styled and visually appealing titles.
+- **Flexible title alignment** - Supports positioning chart titles to achieve the desired layout and presentation.
+- **Improved readability** - Makes chart headings more prominent and easier to understand through customized formatting.
+- **Consistent branding experience** - Applies organization-specific styling to maintain a consistent look and feel across dashboards and reports.
+- **Custom layout configuration** - Demonstrates how title settings can be tailored without affecting chart data or functionality.
+- **Rich data visualization** - Enhances the overall chart presentation by combining customized titles with other chart elements.
+- **Syncfusion Chart integration** - Showcases title customization capabilities available in the Syncfusion Blazor Chart component.
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
@@ -28,13 +34,19 @@ This article explains how to customize the title of [Blazor Chart](https://www.s
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `TitleCustomization.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd How-to-customize-the-title-of-Blazor-charts
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
@@ -94,7 +106,7 @@ The following screenshot illustrates the output of the above code snippet.
 
 ![](/title-customization.png)
 
-**Conclusion**
+## Conclusion
 
 We hope you enjoyed learning how to customize the axis title in Blazor Chart component.
 
